@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/41wy6huewohkn.css","style"]
+:HL["/_next/static/chunks/3o3ws5psej0en.css","style"]
 :HL["/_next/static/media/e8f2fbee2754df70-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo-crer-nombre.png","image"]
 :HL["/img/portada-catamaran.webp","image",{"imageSrcSet":"/img/portada-catamaran-480.webp 480w, /img/portada-catamaran-960.webp 960w, /img/portada-catamaran.webp 2400w","imageSizes":"(min-width: 900px) 56vw, 100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"n8iAlf7gk2uG5o31ROc3j"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"1h4Znu4JACjAvaZLTBCDl"}
