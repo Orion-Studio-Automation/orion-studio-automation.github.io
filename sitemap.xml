@@ -21,6 +21,10 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://crer-web.juanicastore-ftw.workers.dev/viajes/cruceros</loc>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://crer-web.juanicastore-ftw.workers.dev/viajes/grupales</loc>
 <priority>0.8</priority>
 </url>
