@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/3vg-yv9p3ktvz.css","style"]
+:HL["/_next/static/chunks/3z7zzw_y1s4ur.css","style"]
 :HL["/_next/static/media/e8f2fbee2754df70-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo-crer-nombre.png","image"]
 :HL["/img/cat-caribe.webp","image",{"imageSrcSet":"/img/cat-caribe-480.webp 480w, /img/cat-caribe-960.webp 960w, /img/cat-caribe.webp 1400w","imageSizes":"100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"viajes","param":null,"prefetchHints":4160,"slots":{"children":{"name":"categoria","param":{"type":"d","key":"caribe","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"QBCnuV7pcUOaNDXEhijEI"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"viajes","param":null,"prefetchHints":4160,"slots":{"children":{"name":"categoria","param":{"type":"d","key":"caribe","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"slpSzg9gjddpkX0mgSNu4"}
