@@ -2,4 +2,4 @@
 :HL["/_next/static/media/e8f2fbee2754df70-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/logo-crer-nombre.png","image"]
 :HL["/img/portada-rio.webp","image",{"imageSrcSet":"/img/portada-rio-480.webp 480w, /img/portada-rio-960.webp 960w, /img/portada-rio.webp 2000w","imageSizes":"100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"bRjFxov3xwHnnTHLqZkLy"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"rdkxJd4J4rTydVpPd89RN"}
